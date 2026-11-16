@@ -372,3 +372,11 @@ html{scroll-snap-type:y proximity}
 @media(max-width:600px){.hours-info{flex-wrap:wrap;gap:6px 16px}.hours-detail{white-space:normal}}
 /* 5. 좁은 화면: 파이프라인 단계 번호와 NCS 시간 태그를 두 줄로 */
 @media(max-width:600px){.step-top{flex-direction:column;align-items:flex-start;gap:4px}}
+/* 눈길(Eye tracking) 카드: 어두운 배경 + 가로 스크린샷은 큰 1장, 작은 2장 */
+.eye-visual{background:#101318;color:#e8ebf3}
+.feature-shots .shots.wide{grid-template-columns:minmax(0,2fr) minmax(0,1fr);grid-auto-rows:auto;align-items:start;gap:14px 14px}
+.feature-shots .shots.wide>li:first-child{grid-row:span 2}
+.feature-shots .shots.wide .shot img{border:1px solid #ffffff26;border-radius:8px;background:#0b0d12}
+.slider .feature-shots .shots.wide .shot img{border-width:1px;border-radius:8px}
+.feature-shots .shots.wide .shot figcaption{margin-top:6px}
+@media(max-width:800px){.feature-shots .shots.wide>li{flex:0 0 min(78vw,400px)}}

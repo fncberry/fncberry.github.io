@@ -24,7 +24,7 @@ export type Project = {
   workingTitle?: string;
   tagline: string;
   /** 비주얼 영역 배경 테마 */
-  theme: "taxi" | "quest" | "english";
+  theme: "taxi" | "quest" | "eye" | "english";
   role: string;
   badge?: { label: string; live?: boolean };
   lead: string;

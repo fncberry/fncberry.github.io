@@ -94,7 +94,7 @@ function FeatureProject({ project }: { project: Project }) {
       <div className={`feature-shots ${project.theme}-visual`}>
         <div className="case-index">{project.index}</div>
         <p className="feature-tagline">{project.tagline}</p>
-        {shots.length ? <ShotGallery shots={shots} /> : null}
+        {shots.length ? <ShotGallery shots={shots} wide={project.wideShots} /> : null}
       </div>
       <div className="feature-body">
         <ProjectText project={project} action={<Details project={project} />} />
