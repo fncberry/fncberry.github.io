@@ -1,4 +1,4 @@
-import type { CapabilityCard, Lecture, TrainingSegment, TrainingUnit } from "./types";
+import type { CapabilityCard, TrainingSegment, TrainingUnit } from "./types";
 
 export const aiCard = {
   kicker: "CORE / HOW I BUILD",
@@ -69,19 +69,4 @@ export const training = {
     { grade: 3, semester: 2, name: "분석 데이터 피처(Feature) 엔지니어링", code: "2001010512_21v1", hours: 29, tone: "data" },
     { grade: 3, semester: 2, name: "빅데이터 분석 모델링", code: "2001010513_21v1", hours: 33, tone: "data" },
   ] satisfies TrainingUnit[],
-};
-
-// 강의를 진행하면 planned를 지우면 됨. 새 예정 강의는 같은 형식으로 추가.
-export const teaching = {
-  kicker: "TEACHING",
-  title: "바이브코딩 강의",
-  meta: "The Hackerton · 교육 담당 운영진 · 매주 진행",
-  lectures: [
-    { title: "Agent 프로그래밍 환경 세팅", topic: "AI 코딩 에이전트" },
-    { title: "Git 관리 방법", topic: "버전 관리" },
-    { title: "GitHub 협업 방법", topic: "협업 워크플로" },
-    { title: "Skill과 MCP 사용법", topic: "에이전트 확장", planned: true },
-    { title: "Vercel 배포 방법", topic: "웹 배포", planned: true },
-    { title: "마크다운으로 에이전트 대형 프로젝트 관리", topic: "프로젝트 관리", planned: true },
-  ] satisfies Lecture[],
 };

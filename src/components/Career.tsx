@@ -14,6 +14,7 @@ function ActivityList() {
             </div>
             <p className="experience-org">{a.org}</p>
             <p className="experience-role">{a.role}</p>
+            {a.note ? <p className="experience-note">{a.note}</p> : null}
           </div>
         </li>
       ))}
@@ -40,6 +41,7 @@ function AwardList() {
                 {award.subtitle}
               </small>
             ) : null}
+            {award.honor ? <small className="award-honor">{award.honor}</small> : null}
           </h4>
           <div className="award-results">
             {award.results.map((r) => (

@@ -4,9 +4,42 @@ import type { Project } from "./types";
 // shots의 이미지는 public/assets/에 두고, 파일이 아직 없으면 빌드할 때 자동으로 빠짐.
 export const projects: Project[] = [
   {
+    id: "project-saju",
+    layout: "feature",
+    index: "PROJECT 01 / UNIV SAJU",
+    title: "대학사주",
+    shortTitle: "대학사주",
+    tagline: "나와 대학의 궁합, 성적표로.",
+    theme: "saju",
+    role: "백엔드 · 사주 알고리즘 · 데이터 수집",
+    badge: { label: "실매출 운영 중", live: true },
+    summary: "유료 판매 중인 대학 궁합 웹 · 백엔드·사주 알고리즘",
+    lead: "생년월일로 나와 대학의 궁합을 학점 성적표처럼 보여주는 웹 서비스입니다. 출시 일주일 만에 287명이 결제했습니다.",
+    highlights: [
+      { title: "유료 결제", text: "출시 1주일, 유료 결제 287명" },
+      { title: "사주 알고리즘", text: "생년월일시·출생지로 사주를 세워 대학별 궁합을 학점으로 환산" },
+      { title: "대학 데이터", text: "수도권·지방거점국립대 약 30곳의 데이터를 직접 수집·정리" },
+      { title: "전환율 개선", text: "스레드 피드백으로 카카오 로그인 이탈을 확인하고 바로 제거" },
+    ],
+    tags: ["Next.js", "Supabase", "Netlify", "Groble 결제"],
+    links: [{ label: "서비스 바로가기", href: "https://univ-saju.netlify.app/", primary: true }],
+    details: [
+      { title: "무료로 맛보고, 결제로 전부", text: "선택한 대학과의 종합 궁합은 무료로 보여주고, 합격운·미팅운·CC운·복수전공운은 결제 후 공개하는 구조로 설계했습니다." },
+      { title: "출시 이틀 만의 첫 매출", text: "2026년 11월 말 출시 후 이틀 만에 유료 결제가 발생했습니다. 스레드 홍보 몇 시간 만에 구매자 50명을 넘겼고, 릴스·쇼츠까지 이어가 일주일 동안 287명이 결제했습니다." },
+      { title: "운영하며 고친 것", text: "스레드로 들어오는 실시간 반응에서 카카오 로그인 절차 때문에 결제 직전에 이탈한다는 피드백을 확인했습니다. 로그인 단계를 없애 결제까지의 단계를 줄였습니다." },
+      { title: "2인 팀 분업", text: "백엔드, 사주 알고리즘, 대학 데이터 수집과 Next.js 초기 세팅을 맡았습니다. 프론트엔드와 Supabase는 팀원이 맡았습니다." },
+    ],
+    note: "구매 수는 그로블 판매 대시보드 기준입니다 (출시 후 약 1주일).",
+    shots: [
+      { src: "/assets/saju-1-landing.webp", width: 750, height: 1334, caption: "성적표 미리보기", alt: "대학사주 첫 화면. '두근두근.. 운명의 대학은?' 문구 아래 나와 OO대학교의 궁합 성적표 카드가 있고, 종합 궁합 A+, 합격운 B+, 미팅운 A0, CC운 ? 학점이 적혀 있다." },
+      { src: "/assets/saju-3-result.webp", width: 750, height: 1334, caption: "종합 궁합 결과", alt: "대학사주 결과 화면. 고려대학교와의 종합 궁합이 찰떡궁합, 100점 만점에 84점, A0 학점으로 나오고, 합격운·미팅운·CC운·복수전공운 탭과 풀이가 이어진다." },
+      { src: "/assets/saju-4-major.webp", width: 750, height: 1334, caption: "단과대 복수전공운", alt: "복수전공운 결과 화면. 단과대로 경영대학을 고르면 고려대 경영대학과의 궁합이 찰떡궁합, 82점, A0 학점으로 표시된다." },
+    ],
+  },
+  {
     id: "project-quest",
     layout: "feature",
-    index: "PROJECT 01 / LOCAL QUEST",
+    index: "PROJECT 02 / LOCAL QUEST",
     title: "로컬퀘스트",
     tagline: "한산한 곳일수록, 보상은 크게.",
     theme: "quest",
@@ -36,7 +69,7 @@ export const projects: Project[] = [
   {
     id: "project-taxi",
     layout: "feature",
-    index: "PROJECT 02 / TAXI TOGETHER",
+    index: "PROJECT 03 / TAXI TOGETHER",
     title: "택시투게더",
     tagline: "함께 타되, 탄 만큼만.",
     theme: "taxi",
@@ -70,7 +103,7 @@ export const projects: Project[] = [
   {
     id: "project-eye",
     layout: "feature",
-    index: "PROJECT 03 / EYE TRACKING READER",
+    index: "PROJECT 04 / EYE TRACKING READER",
     title: "눈길",
     shortTitle: "눈길",
     tagline: "눈으로 넘기고, 막히면 AI가 설명한다.",
@@ -106,7 +139,7 @@ export const projects: Project[] = [
   {
     id: "project-english",
     layout: "compact",
-    index: "PROJECT 04 / ENGLISH LEARNING",
+    index: "PROJECT 05 / ENGLISH LEARNING",
     title: "문장 단위 영어 독해 프로그램",
     shortTitle: "문장 단위 영어 독해",
     workingTitle: "(가칭)",

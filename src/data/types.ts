@@ -24,7 +24,7 @@ export type Project = {
   workingTitle?: string;
   tagline: string;
   /** 비주얼 영역 배경 테마 */
-  theme: "taxi" | "quest" | "eye" | "english";
+  theme: "saju" | "taxi" | "quest" | "eye" | "english";
   role: string;
   badge?: { label: string; live?: boolean };
   lead: string;
@@ -52,6 +52,8 @@ export type Activity = {
   period: string;
   org: string;
   role: string;
+  /** 역할 아래 작은 회색 한 줄 */
+  note?: string;
   logo: OrgLogo;
 };
 
@@ -60,6 +62,8 @@ export type Award = {
   subtitle?: string;
   /** subtitle을 영문 부제(작은 글씨)로 쓸지, 트랙명(둘째 줄)으로 쓸지 */
   subtitleStyle?: "english" | "track";
+  /** 상격 (예: 대구광역시장상). 부제 뒤에 붙음 */
+  honor?: string;
   results: { year: string; prize: string }[];
   logo: OrgLogo;
 };
@@ -93,4 +97,3 @@ export type TrainingSegment = { label: string; tone: TrainingTone };
 /** NCS 능력단위 이수 내역 한 줄 (성적표 한 행) */
 export type TrainingUnit = { grade: number; semester: number; name: string; code: string; hours: number; tone: TrainingTone };
 
-export type Lecture = { title: string; topic: string; planned?: boolean };
