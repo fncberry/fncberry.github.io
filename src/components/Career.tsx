@@ -4,7 +4,7 @@ import { ContentDialog } from "./ContentDialog";
 import type { Award } from "@/data/types";
 
 /** 섹션에 바로 보이는 수상 개수. 나머지는 '수상 전체 보기'에서 */
-const FEATURED_AWARDS = 4;
+const FEATURED_AWARDS = 5;
 
 /** 최근 수상이 위로. 여러 해에 받은 상은 가장 최근 연도로 비교하고, 같은 해면 데이터 순서를 따름 */
 const latestYear = (award: Award) => Math.max(...award.results.flatMap((r) => r.year.match(/\d{4}/g) ?? []).map(Number));
