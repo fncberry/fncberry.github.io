@@ -12,7 +12,7 @@ export const projects: Project[] = [
     tagline: "나와 대학의 궁합, 성적표로.",
     theme: "saju",
     role: "백엔드 · 사주 알고리즘 · 데이터 수집",
-    badge: { label: "실매출 운영 중", live: true },
+    badges: [{ label: "실매출 운영 중", live: true }, { label: "연합 해커톤 1위", award: true }],
     summary: "유료 판매 중인 대학 궁합 웹 · 백엔드·사주 알고리즘",
     lead: "생년월일로 나와 대학의 궁합을 학점 성적표처럼 보여주는 웹 서비스입니다. 출시 일주일 만에 287명이 결제했습니다.",
     highlights: [
@@ -44,7 +44,7 @@ export const projects: Project[] = [
     tagline: "한산한 곳일수록, 보상은 크게.",
     theme: "quest",
     role: "프론트엔드 · 서비스 기획",
-    badge: { label: "원스토어 출시", live: true },
+    badges: [{ label: "원스토어 출시", live: true }],
     summary: "원스토어 출시 Flutter 앱 · 프론트엔드·기획",
     lead: "덜 붐비는 곳을 걸어서 찾아가는 Flutter 기반 Android 관광 퀘스트 앱입니다. 한산한 장소일수록 보상이 커지도록 설계해, 여행객의 발길을 도시 곳곳으로 나눕니다.",
     highlights: [
@@ -74,7 +74,7 @@ export const projects: Project[] = [
     tagline: "함께 타되, 탄 만큼만.",
     theme: "taxi",
     role: "전체 기획 · 전체 개발",
-    badge: { label: "해커톤 데모" },
+    badges: [{ label: "해커톤 데모" }],
     summary: "구간별 정산 택시 동승 · 기획·전체 개발",
     lead: "같은 방향으로 가는 사람을 연결하고, 각자 탑승한 구간에 맞춰 요금을 나누는 택시 동승 서비스입니다.",
     highlights: [
@@ -109,7 +109,7 @@ export const projects: Project[] = [
     tagline: "눈으로 넘기고, 막히면 AI가 설명한다.",
     theme: "eye",
     role: "팀장(PM) · 시선 추정 엔진 · UX",
-    badge: { label: "INTHON 2026 · 4인 팀" },
+    badges: [{ label: "INTHON 2026 · 4인 팀" }],
     summary: "웹캠 시선 추적 PDF 리더 · 팀장·시선 엔진",
     lead: "웹캠으로 지금 읽는 위치를 따라가는 PDF·TXT 리더입니다. 시선으로 문단을 넘기고, 오래 머문 문단에는 AI 설명을 띄웁니다.",
     highlights: [
@@ -146,7 +146,7 @@ export const projects: Project[] = [
     tagline: "한 문장씩, 이해를 쌓아가다.",
     theme: "english",
     role: "개발",
-    badge: { label: "테스터 빌드" },
+    badges: [{ label: "테스터 빌드" }],
     summary: "교육 프로그램 · 테스터 빌드 개발",
     lead: "영어 문장을 단위로 독해를 연습하는 교육 프로그램입니다. Gemini API를 연동하고, 학습자가 문장을 직접 입력할 수 있는 테스터 빌드를 개발했습니다.",
     highlights: [

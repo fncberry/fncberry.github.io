@@ -11,9 +11,9 @@ function ProjectMeta({ project }: { project: Project }) {
   return (
     <div className="project-meta">
       <span>{project.role}</span>
-      {project.badge ? (
-        <span className={project.badge.live ? "badge-live" : undefined}>{project.badge.label}</span>
-      ) : null}
+      {project.badges?.map((b) => (
+        <span key={b.label} className={b.live ? "badge-live" : b.award ? "badge-award" : undefined}>{b.label}</span>
+      ))}
     </div>
   );
 }

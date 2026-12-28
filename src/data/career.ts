@@ -27,6 +27,13 @@ export const activities: Activity[] = [
 
 export const awards: Award[] = [
   {
+    title: "THE해커톤 : CAMPUS × Groble 연합 해커톤",
+    subtitle: "대학사주",
+    subtitleStyle: "track",
+    results: [{ year: "2026", prize: "1위" }],
+    logo: { kind: "image", src: "/assets/logo-hackerton.webp", width: 320, height: 199, alt: "The Hackerton 로고", variant: "dark" },
+  },
+  {
     title: "한국정보올림피아드 본선",
     subtitle: "Korea Olympiad in Informatics",
     subtitleStyle: "english",

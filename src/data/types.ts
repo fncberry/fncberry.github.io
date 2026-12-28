@@ -26,7 +26,8 @@ export type Project = {
   /** 비주얼 영역 배경 테마 */
   theme: "saju" | "taxi" | "quest" | "eye" | "english";
   role: string;
-  badge?: { label: string; live?: boolean };
+  /** 역할 옆 배지들. live는 초록 점, award는 수상 표시 */
+  badges?: { label: string; live?: boolean; award?: boolean }[];
   lead: string;
   highlights: Highlight[];
   tags: string[];
